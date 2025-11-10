@@ -1,0 +1,28 @@
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\bin\Debug\net9.0\projetoAV2.exe
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\bin\Debug\net9.0\projetoAV2.deps.json
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\bin\Debug\net9.0\projetoAV2.runtimeconfig.json
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\bin\Debug\net9.0\projetoAV2.dll
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\bin\Debug\net9.0\projetoAV2.pdb
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\projetoAV2.GeneratedMSBuildEditorConfig.editorconfig
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\projetoAV2.AssemblyInfoInputs.cache
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\projetoAV2.AssemblyInfo.cs
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\projetoAV2.csproj.CoreCompileInputs.cache
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\projetoAV2.dll
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\refint\projetoAV2.dll
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\projetoAV2.pdb
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\projetoAV2.genruntimeconfig.cache
+D:\arquivos_meus\projetos_programacao\dotnet\projetoAV2\obj\Debug\net9.0\ref\projetoAV2.dll
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\bin\Debug\net9.0\projetoAV2.exe
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\bin\Debug\net9.0\projetoAV2.deps.json
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\bin\Debug\net9.0\projetoAV2.runtimeconfig.json
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\bin\Debug\net9.0\projetoAV2.dll
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\bin\Debug\net9.0\projetoAV2.pdb
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\projetoAV2.GeneratedMSBuildEditorConfig.editorconfig
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\projetoAV2.AssemblyInfoInputs.cache
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\projetoAV2.AssemblyInfo.cs
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\projetoAV2.csproj.CoreCompileInputs.cache
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\projetoAV2.dll
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\refint\projetoAV2.dll
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\projetoAV2.pdb
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\projetoAV2.genruntimeconfig.cache
+D:\arquivos_meus\projetos_programacao\projeto computação científica AV2\projetoAV2\obj\Debug\net9.0\ref\projetoAV2.dll
